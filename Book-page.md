@@ -1,0 +1,1 @@
+Once the user clicks the button result from the search page,it should navigate the user to book page where there is information about the title,author,publication year and ISBN number.We should make ISBN number as primary key and get the remaining details from that number.Then display the reviews if the user left for that book on the website.
