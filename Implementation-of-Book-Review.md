@@ -5,4 +5,4 @@ Users should be able to submit a review and feedback on the book. Where review c
 After the user login. The user should provide the book-id which they want to review. And later the user can rate and write feedback about the book in the comment box.
 
 # Implementation
-Create a table which should contain username,book-id,rating,feedback. Where username and book-id are made primary keys so that only one book can reviewed by one user.
+Create a table which should contain username, book-id, rating, feedback. Where username and book-id are made primary keys so that only one book can reviewed by one user.
