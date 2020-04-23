@@ -5,5 +5,6 @@ In this project 1 we are creating a book review website where the user gets to r
 # USER INTERFACE
 When the user logged in will able to see Homepage which consists of a dropdown box through which the search type is given and below the dropdown box the search box is present where the user gives the search input. The Homepage also consists of a logout button through which the user can logout.
 
-
+# IMPLEMENTATION
+In the flask application file the search function is implemented when the user clicks on the search button. In search function, we filter the given input is present in the database through the search type given in the dropdown box. The filter result is irritated in the HTML file of the home page and the entire details such as ISBN, title and author of the searched book are displayed.
 
